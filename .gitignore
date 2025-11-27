@@ -1,0 +1,4 @@
+/target
+**/*.rs.bk
+# Exception: Ship the brain!
+!brain.json

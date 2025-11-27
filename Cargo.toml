@@ -1,0 +1,18 @@
+[package]
+name = "tic_tac_toe"
+version = "0.1.0"
+edition = "2021"
+description = "An invincible Tic-Tac-Toe bot trained using Reinforcement Learning (Q-Learning) in pure Rust."
+authors = ["Omar Afet"]
+license = "MIT"
+keywords = ["rust", "game", "reinforcement-learning", "cli", "ai"]
+categories = ["games", "command-line-utilities"]
+repository = "https://github.com/OmarAfet/tic_tac_toe"
+readme = "README.md"
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+rand = "0.8"
+colored = "2.0"
+clap = { version = "4.0", features = ["derive"] }
