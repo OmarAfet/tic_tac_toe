@@ -8,7 +8,10 @@ Tic-Tac-Toe is an unbeatable command-line Tic-Tac-Toe game built in **100% Rust*
 
 ## Installation
 
-### Method A: From Source
+### Method A: Pre-built Binary
+Download the latest pre-built binary for your operating system from the [Releases](https://github.com/OmarAfet/tic_tac_toe/releases) page.
+
+### Method B: From Source
 1. Ensure you have [Rust installed](https://rustup.rs/).
 2. Clone the repository:
    ```bash
@@ -19,9 +22,6 @@ Tic-Tac-Toe is an unbeatable command-line Tic-Tac-Toe game built in **100% Rust*
    ```bash
    cargo run --release -- play
    ```
-
-### Method B: Pre-built Binary
-Check the [Releases](https://github.com/OmarAfet/tic_tac_toe/releases) page for your operating system.
 
 ## How to Play
 
